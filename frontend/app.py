@@ -48,7 +48,7 @@ def render_cards(movies: list[dict], show_scores: bool = True) -> None:
         for col, m in zip(cols, movies[start:start + GRID_COLS]):
             with col:
                 if m.get("poster_url"):
-                    st.image(m["poster_url"], use_container_width=True)
+                    st.image(m["poster_url"], width="stretch")
                 else:
                     st.markdown("🎞️ *No poster*")
                 st.markdown(f"**{m['title']}**")
