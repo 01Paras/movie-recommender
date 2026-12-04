@@ -58,12 +58,6 @@ streamlit run frontend/app.py
 - UI: http://localhost:8501
 - API docs (Swagger): http://localhost:8000/docs
 
-### Docker
-
-```bash
-docker compose up --build        # UI on :8501, API on :8000; ./data is mounted into the container
-```
-
 ## API
 
 | Method | Endpoint | Description |
